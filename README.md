@@ -1,4 +1,4 @@
-# ✨ Aplikasi Daftar Tugas
+# ✨ Aplikasi ToDO List
 
 Aplikasi Daftar Tugas yang modern, cepat, dan cantik dibangun dengan **Rust** dan framework **Dioxus**. Aplikasi ini mendukung platform **Desktop** dan **Web** dengan penyimpanan data yang konsisten dan mulus.
 
